@@ -1,6 +1,6 @@
 Welcome to the scratch wiki!
 
-## **Idea:** Intl format support
+## **Idea:** Additional File Formats for intl_translation
 
  - **Possible Mentor(s)**: `alan.knight@gmail.com`
  - **Difficulty**: medium to advanced
